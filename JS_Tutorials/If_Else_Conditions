@@ -1,0 +1,28 @@
+// if(3===3)
+// {
+//     console.log("numbers are equal")
+// }
+
+// if(3===4)
+// {
+//     console.log("numbers are equal")
+// }
+// else{
+//     console.log("numbers are not equal")
+// }
+
+let a = 20
+let b = "test"
+
+if(a===b){
+    console.log("numbers are equal")
+}
+else if(a>b){
+    console.log("a is greater than b")
+}
+else if(a<b){
+    console.log("a is less than b")
+}
+else{
+    console.log("invalid input")
+}
